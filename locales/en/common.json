@@ -1,1 +1,57 @@
-{"app":{"name":"HueLab","tagline":"Palettes that work together"},"common":{"cancel":"Cancel","close":"Close","copied":"Copied","copy":"Copy","delete":"Delete","demo":"Demo data","save":"Save"},"export":{"css":"Copy as CSS variables","json":"Copy as JSON","tail":"Copy as Tailwind config","title":"Export"},"faq":{"a1":"No. Palettes are saved in your browser with local storage.","a2":"Use the lock button on a color, then generate again. Locked colors stay in place.","a3":"Pick a harmony mode first, then generate. Each mode follows a different color rule.","q1":"Where are my palettes saved?","q2":"How do I keep one color while I generate?","q3":"What is the difference between the harmony modes?","title":"Questions"},"footer":{"note":"Demo project. All palettes are generated in your browser.","privacy":"Privacy","terms":"Terms"},"generator":{"analogous":"Analogous","complementary":"Complementary","editHex":"Edit HEX","generate":"Generate palette","harmony":"Harmony","hex":"HEX","hsl":"HSL","lock":"Lock color","locked":"Locked","monochrome":"Monochrome","name":"Palette name","placeholder":"My palette","rgb":"RGB","savePalette":"Save palette","saved":"Palette saved","triadic":"Triadic","unlock":"Unlock color"},"hero":{"cta":"Start generating","ctaSecondary":"How it works","proof":"Generate, edit, save and export in the browser","subtitle":"Generate harmonious palettes, lock the colors you love, edit any swatch and export the result as CSS, JSON or Tailwind config.","title":"Palettes that work together"},"how":{"s1d":"Pick a harmony mode and press generate.","s1t":"Generate","s2d":"Lock favorites, edit hex values and fine tune each swatch.","s2t":"Refine","s3d":"Save the palette to your library or export it as code.","s3t":"Save and export","title":"How it works"},"nav":{"faq":"FAQ","how":"How it works","saved":"Saved palettes"},"saved":{"empty":"No saved palettes yet","emptyHint":"Generate a palette you like, then save it here.","load":"Load","title":"Saved palettes"},"tagline":"A good palette is five colors that agree with each other."}
+{
+  "meta": {"title": "Swatch — Palettes that pass contrast", "description": "Swatch generates five-colour palettes with WCAG contrast already checked, exports tokens for Tailwind and CSS, and keeps the palette you shipped."},
+  "nav": {"product": "Generator", "features": "Why Swatch", "how": "How it works", "pricing": "Pricing", "faq": "FAQ", "cta": "Open the generator", "menu": "Menu", "close": "Close", "skip": "Skip to content", "lang": "العربية"},
+  "hero": {"eyebrow": "Colour tool", "title": "Palettes that pass contrast", "subtitle": "Five colours, contrast checked against AA before you copy a single hex. Export tokens for Tailwind, CSS variables or Figma, and keep the palette you actually shipped.", "proof": "Free forever · WCAG AA checked · Exports in one click", "trust": "22,000 designers generate here each month", "photoAlt": "A designer comparing printed colour swatches", "caption": "Swatch, palette 2409-coral"},
+  "gen": {"label": "Generated", "name": "coral / ink", "seed": "Seed #E4573D", "contrast": "AA on 4 of 5 pairs", "ratio": "4.8:1", "cta": "Regenerate", "copy": "Copy tokens", "swatches": [
+    {"hex": "#E4573D", "role": "Accent"},
+    {"hex": "#1B1A17", "role": "Ink"},
+    {"hex": "#FBF7F2", "role": "Paper"},
+    {"hex": "#8C7A6B", "role": "Muted"},
+    {"hex": "#2F6F5E", "role": "Support"}
+  ]},
+  "wall": {"eyebrow": "Saved this week", "title": "Palettes people shipped", "items": [
+    {"name": "2409 coral", "use": "Editorial, 4 uses", "photo": "pal-1.jpg"},
+    {"name": "2408 sage", "use": "Health app, 9 uses", "photo": "pal-2.jpg"},
+    {"name": "2407 brass", "use": "Agency site, 3 uses", "photo": "pal-3.jpg"}
+  ]},
+  "stats": {"items": [{"value": "5", "label": "colours per palette, no more"}, {"value": "AA", "label": "contrast checked on every pair"}, {"value": "6", "label": "export formats, one click"}, {"value": "22,000", "label": "designers each month"}], "note": "Contrast is measured with the WCAG 2.1 formula at 14px text size."},
+  "problem": {"eyebrow": "Why Swatch", "title": "The palette breaks in the app", "text": "Five pretty swatches, then the grey on the button fails contrast and the accent is unreadable at 14px on a phone in daylight.", "items": [
+    {"title": "Contrast before beauty", "text": "Every palette is scored on the pairs you actually use: text on paper, text on accent, muted on panel."},
+    {"title": "Roles, not just hex", "text": "Each colour is named for its job, so a handover does not need a paragraph of explanation."},
+    {"title": "Tokens that match your stack", "text": "Tailwind config, CSS variables, JSON, Figma variables, Swift and Kotlin, from the same palette."}
+  ]},
+  "features": {"eyebrow": "In the tool", "title": "Built for the handover", "items": [
+    {"title": "Lock what works", "text": "Lock the ink and the paper, regenerate the rest until the accent is right."},
+    {"title": "Dark mode pair", "text": "Every palette generates a dark twin with the same roles, checked separately."},
+    {"title": "Colour-blind check", "text": "Simulate deuteranopia and protanopia on the swatches before you commit."},
+    {"title": "Export in one click", "text": "Tailwind, CSS, JSON, Figma variables, Swift and Kotlin, with the role names kept."},
+    {"title": "Shared team palettes", "text": "A team library with the person who made each palette and the date it shipped."},
+    {"title": "Contrast report", "text": "A one-page PDF listing every pair and its ratio, for the accessibility review."}
+  ]},
+  "steps": {"eyebrow": "How it works", "title": "Seed to tokens in five minutes", "items": [
+    {"title": "Drop a seed colour", "text": "Paste a hex from the brand, or a photo. Swatch builds the four supporting roles around it."},
+    {"title": "Fix what fails", "text": "The failing pair is highlighted with the ratio. Nudge the lightness until it clears AA."},
+    {"title": "Export and ship", "text": "Copy the tokens for your stack and save the palette to the team library with a name."}
+  ]},
+  "social": {"eyebrow": "Designers", "title": "What people say after a handover", "items": [
+    {"quote": "The contrast report ended a two-week argument with a client. Five pairs, four pass, one needs a darker muted.", "name": "Yara Sabry", "role": "Product designer, Kin", "avatar": "avatar-1.jpg"},
+    {"quote": "We export the same palette to Tailwind and to Figma variables. No more hex codes drifting between the two.", "name": "Tomas Lind", "role": "Design engineer, Copenhagen", "avatar": "avatar-2.jpg"},
+    {"quote": "Locking the ink and paper and regenerating the rest is how I found our current brand accent. It took four minutes.", "name": "Mona Adel", "role": "Brand designer, Cairo", "avatar": "avatar-3.jpg"}
+  ]},
+  "pricing": {"eyebrow": "Pricing", "title": "Free for one designer", "subtitle": "Teams pay for the shared library and the contrast report.", "monthly": "Monthly", "yearly": "Yearly", "yearlyNote": "Save 20%", "note": "Prices in USD per seat. The free tier never expires.", "popular": "Most teams pick this", "tiers": [
+    {"name": "Solo", "desc": "One designer, unlimited palettes", "priceMonthly": "Free", "priceYearly": "Free", "period": "forever", "features": ["Unlimited palettes", "All exports", "Dark mode pair", "Contrast check"], "cta": "Open the generator"},
+    {"name": "Team", "desc": "Shared library and reports", "priceMonthly": "$12", "priceYearly": "$9", "period": "per seat", "features": ["Shared library", "Contrast PDF", "Colour-blind check", "Figma variables", "Version history"], "cta": "Start free trial"},
+    {"name": "Studio", "desc": "For agencies and design systems", "priceMonthly": "$49", "priceYearly": "$39", "period": "per seat", "features": ["Client libraries", "Brand guidelines export", "Token API", "Named support"], "cta": "Talk to us"}
+  ]},
+  "faq": {"eyebrow": "FAQ", "title": "Before you generate", "items": [
+    {"q": "What does the contrast check cover?", "a": "Text on paper, text on accent, muted on panel, accent on paper and ink on support, at 14px and 18px, using the WCAG 2.1 formula."},
+    {"q": "Do I own the palettes?", "a": "Yes. They are colours, and you can export them without attribution. We only ask that you do not resell the tool itself."},
+    {"q": "Which exports are included?", "a": "Tailwind config, CSS variables, JSON, Figma variables, Swift and Kotlin. All of them on the free tier."},
+    {"q": "Can I import an existing palette?", "a": "Paste up to five hex codes and Swatch assigns roles, then flags the pairs that fail contrast."}
+  ]},
+  "final": {"title": "Generate one that survives the app", "text": "Drop a seed colour, fix the failing pair, export the tokens.", "cta": "Open the generator", "note": "Free forever · AA checked · Six export formats", "photoAlt": "Printed colour swatches fanned out on a desk"},
+  "form": {"label": "Email", "placeholder": "you@studio.com", "button": "Save my palettes", "errorRequired": "Enter your email to continue.", "errorEmail": "That address does not look right. Check it and try again.", "success": "Thanks. Your palette library link is on the way.", "privacyNote": "We use your email only to save your palettes."},
+  "footer": {"tagline": "Five-colour palettes with contrast already checked.", "product": "Product", "company": "Company", "privacy": "Privacy policy", "terms": "Terms of service", "rights": "All rights reserved.", "privacyText": "This is a demo privacy notice. Swatch stores the palettes you save and nothing about your visitors.", "termsText": "This is a demo terms notice. Team plans are billed per seat and can be cancelled any time."},
+  "cookie": {"text": "We use cookies to remember your language and keep you signed in.", "accept": "Accept", "decline": "Decline"},
+  "misc": {"demo": "Demo data", "backTop": "Back to top"}
+}

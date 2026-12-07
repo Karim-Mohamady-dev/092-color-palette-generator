@@ -1,52 +1,26 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Almarai:wght@400;700&display=swap');
 @import 'tailwindcss';
 
 @theme {
-  --font-sans: 'Poppins', system-ui, 'Segoe UI', Tahoma, sans-serif;
-  --color-ink: #181818;
-  --color-surface: #f5f5f5;
-  --color-line: #e3e3e3;
-  --color-accent: #e11d48;
-  --color-accent-soft: #ffe4e6;
+  --font-display: 'Public Sans', 'Almarai', system-ui, sans-serif;
+  --font-sans: 'Public Sans', 'Almarai', system-ui, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, monospace;
+  --color-paper: #fbfaf6;
+  --color-panel: #ffffff;
+  --color-ink: #111111;
+  --color-muted: #6a6660;
+  --color-line: #e5e2d9;
+  --color-accent: #111111;
+  --color-onaccent: #ffffff;
+  --radius: 10px;
 }
 
-html { font-family: var(--font-sans); }
-body { background-color: #ffffff; color: #181818; }
-h1, h2, h3, h4 { text-wrap: balance; }
+html { scroll-behavior: smooth; }
+body { background-color: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; letter-spacing: -0.03em; font-weight: 600; }
 p { text-wrap: pretty; }
-.heading-1 { font-size: var(--text-6xl); line-height: 1; font-weight: 600; }
-.heading-2 { font-size: var(--text-5xl); line-height: 1; font-weight: 600; }
-.heading-3 { font-size: var(--text-4xl); line-height: 2.5rem; font-weight: 600; }
-.heading-5 { font-size: var(--text-2xl); line-height: 2rem; font-weight: 600; }
-.heading-6 { font-size: var(--text-xl); line-height: 1.75rem; font-weight: 600; }
-.title-1 { font-size: var(--text-xl); line-height: 1.75rem; font-weight: 500; }
-.title-2 { font-size: var(--text-lg); line-height: 1.75rem; font-weight: 500; }
-.title-3 { font-size: var(--text-base); line-height: 1.5rem; font-weight: 500; }
-.title-4 { font-size: var(--text-sm); line-height: 1.25rem; font-weight: 500; }
-.body-2 { font-size: var(--text-base); line-height: 1.5rem; font-weight: 500; }
-.body-3 { font-size: var(--text-base); line-height: 1.5rem; font-weight: 400; }
-.body-5 { font-size: var(--text-sm); line-height: 1.25rem; font-weight: 500; }
-.body-6 { font-size: var(--text-sm); line-height: 1.25rem; font-weight: 400; }
-.button-md { font-size: var(--text-base); line-height: 1.5rem; font-weight: 600; }
-.button-sm { font-size: var(--text-sm); line-height: 1.25rem; font-weight: 600; }
-.caption-2 { font-size: var(--text-sm); line-height: 1.25rem; font-weight: 400; }
-.caption-4 { font-size: var(--text-xs); line-height: 1rem; font-weight: 500; }
-.caption-5 { font-size: var(--text-xs); line-height: 1rem; font-weight: 400; }
-.hero-gradient {
-  background: linear-gradient(to left, #ffffff, #9b9b9b);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-.hero-gradient-light {
-  background: linear-gradient(to left, #000000, #666666);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-.motion-base { transition-timing-function: cubic-bezier(0.22,1,0.36,1); transition-duration: 500ms; }
-.motion-hover { transition-timing-function: cubic-bezier(0.22,1,0.36,1); transition-duration: 300ms; }
-:focus-visible { outline: 2px solid #e11d48; outline-offset: 2px; }
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
-}
+html[dir='rtl'] body { font-family: 'Almarai', system-ui, sans-serif; }
+.mono { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.02em; text-transform: uppercase; }
+html[dir='rtl'] .mono { font-family: 'Almarai', system-ui, sans-serif; letter-spacing: 0; text-transform: none; }
+:focus-visible { outline: 2px solid #e4573d; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; } }
